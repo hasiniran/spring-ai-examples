@@ -25,6 +25,9 @@ This project bridges the gap between natural language and structured API calls.
    * Phase B: Call Open-Meteo API for real-time temperature.
 4. **Synthesis:** The LLM receives the raw data and formats a human-friendly response.
 
+   <img width="798" height="1525" alt="Untitled diagram-2026-01-31-184445" src="https://github.com/user-attachments/assets/d5ba2ff4-023e-4af3-aea6-f5fbc0313dac" />
+
+
 ### 🛠️ Prerequisites
 
 * Java 21 (LTS)
